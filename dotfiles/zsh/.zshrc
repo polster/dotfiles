@@ -80,3 +80,8 @@ if [ -x "$HOME/.local/bin/hermes" ]
 then
     export PATH="$HOME/.local/bin:$PATH"
 fi
+
+# Source machine-specific settings (not under version control) if present
+if [[ -r "${HOME}/.zshrc.local" ]]; then
+  source "${HOME}/.zshrc.local"
+fi
